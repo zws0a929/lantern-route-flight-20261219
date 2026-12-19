@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Route — ring-runner flight over the estuary</title>
+<meta name="description" content="A small offline flight game: take off from the estuary strip, thread the lantern rings over coast, fields, river and town, then land back on the runway.">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Lantern Route flight game canvas"></canvas>
+  <div id="fallback" hidden>
+    <h1>Lantern Route</h1>
+    <p>This game needs a browser with canvas support. Please try a recent desktop Chrome.</p>
+  </div>
+  <noscript>
+    <div class="noscript-note">Lantern Route needs JavaScript enabled to fly.</div>
+  </noscript>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
